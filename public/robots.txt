@@ -1,0 +1,9 @@
+# robots.txt for NavSphere
+
+User-agent: *
+Allow: /
+Disallow: /linux/
+Disallow: /linux
+
+# Sitemap
+Sitemap: https://tool-go.com/sitemap.xml
